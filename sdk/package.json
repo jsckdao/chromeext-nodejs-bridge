@@ -1,0 +1,38 @@
+{
+  "name": "chromeext-nodejs-bridge-sdk",
+  "version": "0.1.1",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "description": "Node.js SDK for the Chrome extension ↔ Node.js bridge, providing a WebSocket server and message routing API.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jsckdao/chromeext-nodejs-bridge.git",
+    "directory": "sdk"
+  },
+  "homepage": "https://github.com/jsckdao/chromeext-nodejs-bridge/tree/main/sdk",
+  "bugs": {
+    "url": "https://github.com/jsckdao/chromeext-nodejs-bridge/issues"
+  },
+  "author": "jsckdao",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "start": "node dist/test.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.5.10",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}

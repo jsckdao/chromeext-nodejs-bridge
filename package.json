@@ -1,0 +1,30 @@
+{
+  "name": "chromeext-nodejs-bridge",
+  "description": "Bridge browser extensions to a local Node.js process via WebSocket + runtime messaging.",
+  "version": "0.1.1",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jsckdao/chromeext-nodejs-bridge.git"
+  },
+  "homepage": "https://github.com/jsckdao/chromeext-nodejs-bridge",
+  "bugs": {
+    "url": "https://github.com/jsckdao/chromeext-nodejs-bridge/issues"
+  },
+  "author": "jsckdao",
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build",
+    "build:firefox": "wxt build -b firefox",
+    "zip": "wxt zip",
+    "zip:firefox": "wxt zip -b firefox",
+    "compile": "tsc --noEmit",
+    "postinstall": "wxt prepare"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "wxt": "^0.20.6"
+  }
+}
